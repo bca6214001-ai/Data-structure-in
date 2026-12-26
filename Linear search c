@@ -1,1 +1,32 @@
-
+include<stdio.h>
+#include<conio.h>
+void main()
+{
+ int a[50], n, i, key, found=0;
+ clrscr();
+ printf("Enter number of elements: ");
+ scanf("%d",&n);
+ printf("Enter array elements:\n");
+ for(i=0;i<n;i++)
+ scanf("%d",&a[i]);
+ printf("Enter element to search: ");
+ scanf("%d",&key);
+ for(i=0;i<n;i++)
+ {
+ if(a[i]==key)
+ {
+ found=1break;
+ }
+ }
+ if(found==1)
+ printf("Element found at position %d",i+1);
+ else
+ printf("Element not found");
+ getch();
+}
+Output – Linear Search
+Enter number of elements: 5
+Enter array elements:
+10 20 30 40 50
+Enter element to search: 30
+Element found a
